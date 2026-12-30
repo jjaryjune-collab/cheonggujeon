@@ -1,0 +1,12 @@
+{
+  "sampleId": "P-04",
+  "isFictional": true,
+  "policySampleId": "S-04",
+  "format": "sample-v1",
+  "rawText": "[가상 지급내역서·샘플]\n보험사: 익명 가상 증권(가상)\n1. 실손(급여 본인부담) 137,986원\n2. 실손(비급여) 30,000원\n지급 합계 167,986원",
+  "paidLines": [
+    { "termId": "T1", "label": "실손(급여 본인부담)", "amount": 137986 },
+    { "termId": "T2", "label": "실손(비급여)", "amount": 30000 }
+  ],
+  "paidTotal": 167986
+}

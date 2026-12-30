@@ -1,0 +1,51 @@
+[
+  {
+    "id": "bronchitis",
+    "name": "급성 기관지염",
+    "code": "J20.9",
+    "visitType": "outpatient",
+    "days": 1,
+    "amounts": { "selfPay": 17000, "nonCovered": 33000, "prescription": 8000 }
+  },
+  {
+    "id": "gastritis",
+    "name": "급성 위염",
+    "code": "K29.7",
+    "visitType": "outpatient",
+    "days": 1,
+    "amounts": { "selfPay": 22000, "nonCovered": 15000, "prescription": 12000 }
+  },
+  {
+    "id": "ankle",
+    "name": "발목 염좌",
+    "code": "S93.4",
+    "visitType": "outpatient",
+    "days": 1,
+    "amounts": { "selfPay": 19000, "nonCovered": 45000, "prescription": 6000 }
+  },
+  {
+    "id": "tonsillitis",
+    "name": "급성 편도염",
+    "code": "J03.9",
+    "visitType": "outpatient",
+    "days": 1,
+    "amounts": { "selfPay": 15000, "nonCovered": 12000, "prescription": 7000 }
+  },
+  {
+    "id": "pneumonia",
+    "name": "폐렴(입원)",
+    "code": "J18.9",
+    "visitType": "inpatient",
+    "days": 4,
+    "amounts": { "selfPay": 60000, "nonCovered": 50000, "prescription": 15000 }
+  },
+  {
+    "id": "anon-outpatient",
+    "name": "익명 외래 진료 샘플",
+    "code": "가상",
+    "visitType": "outpatient",
+    "days": 1,
+    "amounts": { "selfPay": 172482, "nonCovered": 57738, "prescription": 0 },
+    "policySampleId": "S-04"
+  }
+]

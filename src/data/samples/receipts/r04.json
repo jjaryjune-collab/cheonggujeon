@@ -1,0 +1,21 @@
+{
+  "sampleId": "R-04",
+  "isFictional": true,
+  "anonymous": true,
+  "policySampleId": "S-04",
+  "label": "익명 외래 진료 샘플",
+  "visitType": "outpatient",
+  "totalBilled": 427665,
+  "publicShare": 197445,
+  "patientPaid": 230220,
+  "lines": [
+    { "id": "L1", "label": "진찰료", "amount": 11950, "termId": "T1" },
+    { "id": "L2", "label": "검사료", "amount": 154143, "termId": "T1" },
+    { "id": "L3", "label": "영상진단료", "amount": 6475, "termId": "T1" },
+    { "id": "L4", "label": "CT진단료", "amount": 13810, "termId": "T2" },
+    { "id": "L5", "label": "선별급여", "amount": 43928, "termId": "T2" },
+    { "id": "L6", "label": "끝수처리", "amount": -86, "termId": "T1" }
+  ],
+  "totals": { "selfPay": 172482, "nonCovered": 57738 },
+  "note": "가상 샘플 · 실제 보험금 계산 아님"
+}

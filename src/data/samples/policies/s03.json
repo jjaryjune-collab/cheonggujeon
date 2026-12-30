@@ -1,0 +1,92 @@
+{
+  "sampleId": "S-03",
+  "isFictional": true,
+  "label": "가상 샘플 증권",
+  "insurer": {
+    "brandName": "삼성화재",
+    "displayName": "삼성화재(가상 샘플)",
+    "genrankEntitySlug": "삼성화재"
+  },
+  "productName": "가상 실손의료비보험 S-03",
+  "policyNumber": "SAMPLE-0003",
+  "enrolledAt": "2022-05-01",
+  "generation": "sample-v3",
+  "summary": "비급여 1회 한도 40,000원·공제율 25%로 가장 넓은 가상 약관. 올해 통원 사용 이력 120,000원.",
+  "statementSampleId": "P-03",
+  "termsVerified": false,
+  "cumulativeLimit": {
+    "state": "unknown",
+    "medical": null,
+    "daily": null
+  },
+  "terms": [
+    {
+      "id": "T1",
+      "name": "질병통원(외래)",
+      "shortName": "질병통원(외래)",
+      "clause": "가상약관 제3조 1항",
+      "category": "covered_selfpay",
+      "lineKey": "selfPay",
+      "perVisitLimit": 30000,
+      "annualLimit": 5000000,
+      "copayRate": 0.2,
+      "accepted": true,
+      "clauseText": "질병으로 통원(외래) 진료를 받은 경우 방문 1회당 급여 본인부담금에서 20%를 공제한 금액을 지급한다. 1회 한도 30,000원, 연간 한도 5,000,000원."
+    },
+    {
+      "id": "T2",
+      "name": "질병통원(비급여)",
+      "shortName": "질병통원(비급여)",
+      "clause": "가상약관 제3조 2항",
+      "category": "noncovered",
+      "lineKey": "nonCovered",
+      "perVisitLimit": 40000,
+      "annualLimit": 5000000,
+      "copayRate": 0.25,
+      "accepted": true,
+      "clauseText": "질병으로 통원(외래) 진료를 받은 경우 비급여 진료비에서 25%를 공제한 금액을 지급한다. 1회 한도 40,000원, 연간 한도 5,000,000원."
+    },
+    {
+      "id": "T3",
+      "name": "처방조제",
+      "shortName": "처방조제",
+      "clause": "가상약관 제4조",
+      "category": "prescription",
+      "lineKey": "prescription",
+      "perVisitLimit": 15000,
+      "annualLimit": 1500000,
+      "copayRate": 0.1,
+      "accepted": true,
+      "clauseText": "처방전에 따라 약국에서 조제받은 약제비에서 10%를 공제한 금액을 지급한다. 1회 한도 15,000원, 연간 한도 1,500,000원."
+    },
+    {
+      "id": "T4",
+      "name": "질병입원",
+      "shortName": "질병입원",
+      "clause": "가상약관 제2조",
+      "category": "hospitalization",
+      "lineKey": "inpatientDaily",
+      "perDayLimit": 100000,
+      "annualLimit": 100000000,
+      "copayRate": 0.2,
+      "accepted": true,
+      "clauseText": "질병으로 입원한 경우 1일당 급여 본인부담금에서 20%를 공제한 금액을 지급한다. 1일 한도 100,000원, 연간 한도 100,000,000원."
+    }
+  ],
+  "gaps": [
+    {
+      "name": "입원일당",
+      "note": "3일 입원 시 받을 금액이 0원으로 계산됩니다."
+    },
+    {
+      "name": "수술비",
+      "note": "수술 1회 기준 지급 담보가 없습니다."
+    }
+  ],
+  "usedThisYear": {
+    "T1": 120000,
+    "T2": 0,
+    "T3": 0,
+    "T4": 0
+  }
+}

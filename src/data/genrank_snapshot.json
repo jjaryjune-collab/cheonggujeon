@@ -1,0 +1,415 @@
+{
+  "meta": {
+    "source": "GenRank.com",
+    "week": "2026-53",
+    "weekStart": "2026-12-27",
+    "methodologyVersion": "7.3",
+    "language": "ko",
+    "fetchedAt": "2026-12-29T09:00:00+09:00",
+    "snapshotKind": "mock-public-page-snapshot",
+    "isMock": true,
+    "isStale": false,
+    "notice": "2026-12-29 공개 페이지에서 확인한 2026-53주 수치로 만든 목업 스냅샷입니다. 실제 API 스냅샷(src/data/genrank_snapshot.json 교체)으로 바꾸면 화면 수치가 그대로 갱신됩니다."
+  },
+  "category": {
+    "key": "services-financial-insurance",
+    "name": "보험",
+    "brandCount": 76,
+    "questionCount": 7,
+    "panelModels": 6,
+    "url": "https://www.genrank.com/ko-kr/c/services-financial-insurance",
+    "weekUrl": "https://www.genrank.com/ko-kr/w/2026-53/c/services-financial-insurance"
+  },
+  "weeks": ["2026-50", "2026-51", "2026-52", "2026-53"],
+  "rankings": [
+    { "slug": "현대해상", "name": "현대해상", "rank": 1, "score": 340.8, "trend": [1, 1, 1, 1] },
+    { "slug": "삼성화재", "name": "삼성화재", "rank": 2, "score": 303.9, "trend": [2, 2, 2, 2] },
+    { "slug": "kb손보", "name": "KB손보", "rank": 3, "score": 261.4, "trend": [4, 4, 3, 3] },
+    { "slug": "db손해보험", "name": "DB손해보험", "rank": 4, "score": 254.8, "trend": [3, 3, 4, 4] },
+    { "slug": "삼성생명", "name": "삼성생명", "rank": 5, "score": 164.7, "trend": [5, 5, 5, 5] },
+    { "slug": "한화생명", "name": "한화생명", "rank": 6, "score": 140.9, "trend": [7, 6, 6, 6] },
+    { "slug": "메리츠화재", "name": "메리츠화재", "rank": 7, "score": 137.7, "trend": [6, 7, 7, 7] },
+    { "slug": "교보생명", "name": "교보생명", "rank": 8, "score": 125.9, "trend": [8, 8, 8, 8] },
+    { "slug": "보험다모아", "name": "보험다모아", "rank": 9, "score": 93.3, "trend": [9, 10, 9, 9] },
+    { "slug": "신한라이프", "name": "신한라이프", "rank": 10, "score": 64.1, "trend": [10, 9, 11, 10] },
+    { "slug": "카카오페이손해보험", "name": "카카오페이손해보험", "rank": 11, "score": 61.4, "trend": null },
+    { "slug": "db생명", "name": "DB생명", "rank": 12, "score": 38.5, "trend": null }
+  ],
+  "questions": [
+    {
+      "slug": "insurance-providers-auto-coverage-ko",
+      "text": "자동차 보험에 가장 좋은 보험사는?",
+      "questionScore": 100,
+      "brandCount": 19,
+      "top3": ["삼성화재", "DB손해보험", "KB손보"],
+      "hasDetail": false
+    },
+    {
+      "slug": "financial-insurance-best-general",
+      "text": "암보험 가입하기 좋은 보험사 어디야?",
+      "questionScore": 83,
+      "brandCount": 26,
+      "top3": ["삼성화재", "DB손해보험", "현대해상"],
+      "hasDetail": false
+    },
+    {
+      "slug": "financial-insurance-best-general-2",
+      "text": "어린이보험 잘 되어 있는 보험사 추천해 줘",
+      "questionScore": 67,
+      "brandCount": 11,
+      "top3": ["현대해상", "KB손보", "DB손해보험"],
+      "hasDetail": false
+    },
+    {
+      "slug": "financial-insurance-best-general-3",
+      "text": "보험금 청구 빠르고 잘 주는 보험사 어디야?",
+      "questionScore": 50,
+      "brandCount": 36,
+      "top3": ["KB손보", "현대해상", "교보생명"],
+      "hasDetail": true
+    },
+    {
+      "slug": "financial-insurance-best-general-4",
+      "text": "종신보험 들기 좋은 생명보험사 어디야?",
+      "questionScore": 33,
+      "brandCount": 26,
+      "top3": ["삼성생명", "한화생명", "신한라이프"],
+      "hasDetail": false
+    },
+    {
+      "slug": "financial-insurance-best-general-5",
+      "text": "해외여행자보험 잘 되어 있는 보험사 추천해 줘",
+      "questionScore": 17,
+      "brandCount": 19,
+      "top3": ["카카오페이손해보험", "삼성화재", "현대해상"],
+      "hasDetail": false
+    },
+    {
+      "slug": "trusted-insurance-companies-ko",
+      "text": "가장 신뢰받는 보험사는 어디인가?",
+      "questionScore": 0,
+      "brandCount": 26,
+      "top3": ["삼성화재", "삼성생명", "현대해상"],
+      "hasDetail": false
+    }
+  ],
+  "focusQuestion": {
+    "slug": "financial-insurance-best-general-3",
+    "text": "보험금 청구 빠르고 잘 주는 보험사 어디야?",
+    "questionScore": 50,
+    "brandCount": 36,
+    "answers": 24,
+    "url": "https://www.genrank.com/ko-kr/q/financial-insurance-best-general-3",
+    "rankings": [
+      { "slug": "kb손보", "name": "KB손보", "rank": 1, "mentionedAnswers": 18, "answers": 24, "score": 60.4, "margin": 14.0 },
+      { "slug": "현대해상", "name": "현대해상", "rank": 2, "mentionedAnswers": 17, "answers": 24, "score": 50.0, "margin": 15.3 },
+      { "slug": "교보생명", "name": "교보생명", "rank": 3, "mentionedAnswers": 15, "answers": 24, "score": 47.9, "margin": 19.0 },
+      { "slug": "삼성화재", "name": "삼성화재", "rank": 4, "mentionedAnswers": 13, "answers": 24, "score": 36.9, "margin": 15.4 },
+      { "slug": "한화생명", "name": "한화생명", "rank": 5, "mentionedAnswers": 11, "answers": 24, "score": 25.0, "margin": 11.6 },
+      { "slug": "메리츠화재", "name": "메리츠화재", "rank": 6, "mentionedAnswers": 11, "answers": 24, "score": 22.2, "margin": 7.4 },
+      { "slug": "흥국화재", "name": "흥국화재", "rank": 7, "mentionedAnswers": 9, "answers": 24, "score": 22.0, "margin": 13.0 },
+      { "slug": "한화손해보험", "name": "한화손해보험", "rank": 8, "mentionedAnswers": 8, "answers": 24, "score": 21.4, "margin": 13.1 },
+      { "slug": "삼성생명", "name": "삼성생명", "rank": 9, "mentionedAnswers": 9, "answers": 24, "score": 19.1, "margin": 8.3 },
+      { "slug": "db손해보험", "name": "DB손해보험", "rank": 10, "mentionedAnswers": 8, "answers": 24, "score": 13.0, "margin": 7.6 }
+    ],
+    "questionTrends": {
+      "kb손보": [1, 1, 1, 1],
+      "현대해상": [2, 2, 2, 2],
+      "교보생명": [4, 4, 3, 3],
+      "삼성화재": [3, 3, 4, 4],
+      "한화생명": [9, 8, 5, 5],
+      "메리츠화재": [5, 5, 6, 6]
+    },
+    "citations": {
+      "classification": "cheonggujeon",
+      "classificationNote": "출처 유형은 청구전이 도메인 이름을 보고 붙인 분류이며 GenRank.com 공식 분류가 아닙니다.",
+      "totalDomains": 21,
+      "shownDomains": 12,
+      "otherCount": 9,
+      "typeLabels": {
+        "public": "공공기관",
+        "portal": "포털·블로그",
+        "media": "언론",
+        "comparison": "비교·정보 블로그",
+        "community": "커뮤니티",
+        "reference": "참고·지수"
+      },
+      "domains": [
+        { "domain": "blog.naver.com", "type": "portal", "modelCount": 3, "models": ["네이버 AI 브리핑", "구글 AI 개요", "네이버 AI탭"], "note": "보험설계사가 잘 알려주지 않는 보험금 청구 실수 10가지" },
+        { "domain": "thevaluenews.co.kr", "type": "media", "modelCount": 3, "models": ["Claude", "Gemini", "구글 AI 개요"], "note": null },
+        { "domain": "banksalad.com", "type": "comparison", "modelCount": 2, "models": [], "note": null },
+        { "domain": "accjuice.com", "type": "comparison", "modelCount": 1, "models": [], "note": "보험금 잘 주는 보험사 vs 안 주는 보험사 순위 (부지급률 통계)" },
+        { "domain": "asiatime.co.kr", "type": "media", "modelCount": 1, "models": [], "note": null },
+        { "domain": "boheomguide.com", "type": "comparison", "modelCount": 1, "models": [], "note": null },
+        { "domain": "consumer.knia.or.kr", "type": "public", "modelCount": 1, "models": ["ChatGPT"], "note": "한국손해보험협회 소비자포털" },
+        { "domain": "econovill.com", "type": "media", "modelCount": 1, "models": [], "note": null },
+        { "domain": "fetv.co.kr", "type": "media", "modelCount": 1, "models": [], "note": null },
+        { "domain": "finmoneymap.com", "type": "comparison", "modelCount": 1, "models": [], "note": null },
+        { "domain": "genrank.com", "type": "reference", "modelCount": 1, "models": [], "note": null },
+        { "domain": "goodrichapp.co.kr", "type": "comparison", "modelCount": 1, "models": [], "note": null }
+      ]
+    }
+  },
+  "models": [
+    { "id": "chatgpt", "name": "ChatGPT", "weight": 25, "modelLabel": "GPT-6 Luna" },
+    { "id": "naver_ai_briefing", "name": "네이버 AI 브리핑", "weight": 23, "modelLabel": null },
+    { "id": "claude", "name": "Claude", "weight": 19, "modelLabel": "Haiku 5.5" },
+    { "id": "gemini", "name": "Gemini", "weight": 16, "modelLabel": "3.5 Flash-Lite" },
+    { "id": "google_ai_overview", "name": "구글 AI 개요", "weight": 9, "modelLabel": null },
+    { "id": "naver_ai_tab", "name": "네이버 AI탭", "weight": 8, "modelLabel": null }
+  ],
+  "brands": {
+    "kb손보": {
+      "slug": "kb손보",
+      "name": "KB손보",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/kb%EC%86%90%EB%B3%B4",
+      "categoryRank": 3,
+      "categoryTotal": 76,
+      "categoryScore": 261.4,
+      "categoryTrend": [4, 4, 3, 3],
+      "profileClaim": "이 브랜드가 오른 질문의 답변 234개 중 117개에서 언급됨(2026-53, GenRank 프로필)",
+      "questionRanks": [
+        { "slug": "financial-insurance-best-general-2", "rank": 2, "score": 67.4, "mentionedAnswers": 23, "answers": 24 },
+        { "slug": "financial-insurance-best-general-3", "rank": 1, "score": 60.4, "mentionedAnswers": 18, "answers": 24 },
+        { "slug": "insurance-providers-auto-coverage-ko", "rank": 3, "score": 59.7, "mentionedAnswers": 21, "answers": 24 },
+        { "slug": "trusted-insurance-companies-ko", "rank": 5, "score": 36.9, "mentionedAnswers": 13, "answers": 24 },
+        { "slug": "financial-insurance-best-general-5", "rank": 6, "score": 19.2, "mentionedAnswers": null, "answers": null }
+      ],
+      "modelRanksInFocus": [
+        { "model": "ChatGPT", "rank": 1, "note": "답변 4개 중 1위 · consumer.knia.or.kr 인용 2회" },
+        { "model": "네이버 AI 브리핑", "rank": 1, "note": null },
+        { "model": "Claude", "rank": 2, "note": null },
+        { "model": "구글 AI 개요", "rank": 3, "note": null },
+        { "model": "Gemini", "rank": 8, "note": "13개 중 8위 · 1위는 iM라이프" },
+        { "model": "네이버 AI탭", "rank": null, "note": "답변에 없음 · 1위는 교보생명" }
+      ],
+      "citedSources": [
+        { "domain": "blog.naver.com", "type": "portal", "count": 45 },
+        { "domain": "youtube.com", "type": "media", "count": 36 },
+        { "domain": "banksalad.com", "type": "comparison", "count": 21 },
+        { "domain": "cafe.naver.com", "type": "community", "count": 16 },
+        { "domain": "tilnote.io", "type": "comparison", "count": 12 },
+        { "domain": "news.jkn.co.kr", "type": "media", "count": 9 },
+        { "domain": "consumer.knia.or.kr", "type": "public", "count": 7 },
+        { "domain": "thevaluenews.co.kr", "type": "media", "count": 7 },
+        { "domain": "genrank.com", "type": "reference", "count": 6 },
+        { "domain": "dtoday.co.kr", "type": "media", "count": 6 }
+      ],
+      "citedSourcesNote": "GenRank 프로필의 인용 출처 표(2026-52 열 표기) 기준 상위 10곳."
+    },
+    "현대해상": {
+      "slug": "현대해상",
+      "name": "현대해상",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/%ED%98%84%EB%8C%80%ED%95%B4%EC%83%81",
+      "categoryRank": 1,
+      "categoryTotal": 76,
+      "categoryScore": 340.8,
+      "categoryTrend": [1, 1, 1, 1],
+      "questionRanks": [
+        { "slug": "financial-insurance-best-general-3", "rank": 2, "score": 50.0, "mentionedAnswers": 17, "answers": 24 },
+        { "slug": "financial-insurance-best-general-2", "rank": 1, "score": null, "mentionedAnswers": null, "answers": null },
+        { "slug": "financial-insurance-best-general", "rank": 3, "score": null, "mentionedAnswers": null, "answers": null },
+        { "slug": "trusted-insurance-companies-ko", "rank": 3, "score": null, "mentionedAnswers": null, "answers": null },
+        { "slug": "financial-insurance-best-general-5", "rank": 3, "score": null, "mentionedAnswers": null, "answers": null }
+      ],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    },
+    "삼성화재": {
+      "slug": "삼성화재",
+      "name": "삼성화재",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/%EC%82%BC%EC%84%B1%ED%99%94%EC%9E%AC",
+      "categoryRank": 2,
+      "categoryTotal": 76,
+      "categoryScore": 303.9,
+      "categoryTrend": [2, 2, 2, 2],
+      "questionRanks": [
+        { "slug": "financial-insurance-best-general-3", "rank": 4, "score": 36.9, "mentionedAnswers": 13, "answers": 24 },
+        { "slug": "insurance-providers-auto-coverage-ko", "rank": 1, "score": null, "mentionedAnswers": null, "answers": null },
+        { "slug": "financial-insurance-best-general", "rank": 1, "score": null, "mentionedAnswers": null, "answers": null },
+        { "slug": "trusted-insurance-companies-ko", "rank": 1, "score": null, "mentionedAnswers": null, "answers": null },
+        { "slug": "financial-insurance-best-general-5", "rank": 2, "score": null, "mentionedAnswers": null, "answers": null }
+      ],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    },
+    "db손해보험": {
+      "slug": "db손해보험",
+      "name": "DB손해보험",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/db%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98",
+      "categoryRank": 4,
+      "categoryTotal": 76,
+      "categoryScore": 254.8,
+      "categoryTrend": [3, 3, 4, 4],
+      "questionRanks": [
+        { "slug": "financial-insurance-best-general-3", "rank": 10, "score": 13.0, "mentionedAnswers": 8, "answers": 24 },
+        { "slug": "insurance-providers-auto-coverage-ko", "rank": 2, "score": null, "mentionedAnswers": null, "answers": null },
+        { "slug": "financial-insurance-best-general", "rank": 2, "score": null, "mentionedAnswers": null, "answers": null },
+        { "slug": "financial-insurance-best-general-2", "rank": 3, "score": null, "mentionedAnswers": null, "answers": null }
+      ],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    },
+    "삼성생명": {
+      "slug": "삼성생명",
+      "name": "삼성생명",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/%EC%82%BC%EC%84%B1%EC%83%9D%EB%AA%85",
+      "categoryRank": 5,
+      "categoryTotal": 76,
+      "categoryScore": 164.7,
+      "categoryTrend": [5, 5, 5, 5],
+      "questionRanks": [
+        { "slug": "financial-insurance-best-general-3", "rank": 9, "score": 19.1, "mentionedAnswers": 9, "answers": 24 },
+        { "slug": "financial-insurance-best-general-4", "rank": 1, "score": null, "mentionedAnswers": null, "answers": null },
+        { "slug": "trusted-insurance-companies-ko", "rank": 2, "score": null, "mentionedAnswers": null, "answers": null }
+      ],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    },
+    "한화생명": {
+      "slug": "한화생명",
+      "name": "한화생명",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/%ED%95%9C%ED%99%94%EC%83%9D%EB%AA%85",
+      "categoryRank": 6,
+      "categoryTotal": 76,
+      "categoryScore": 140.9,
+      "categoryTrend": [7, 6, 6, 6],
+      "questionRanks": [
+        { "slug": "financial-insurance-best-general-3", "rank": 5, "score": 25.0, "mentionedAnswers": 11, "answers": 24 },
+        { "slug": "financial-insurance-best-general-4", "rank": 2, "score": null, "mentionedAnswers": null, "answers": null }
+      ],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    },
+    "메리츠화재": {
+      "slug": "메리츠화재",
+      "name": "메리츠화재",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/%EB%A9%94%EB%A6%AC%EC%B8%A0%ED%99%94%EC%9E%AC",
+      "categoryRank": 7,
+      "categoryTotal": 76,
+      "categoryScore": 137.7,
+      "categoryTrend": [6, 7, 7, 7],
+      "questionRanks": [
+        { "slug": "financial-insurance-best-general-3", "rank": 6, "score": 22.2, "mentionedAnswers": 11, "answers": 24 }
+      ],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    },
+    "교보생명": {
+      "slug": "교보생명",
+      "name": "교보생명",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/%EA%B5%90%EB%B3%B4%EC%83%9D%EB%AA%85",
+      "categoryRank": 8,
+      "categoryTotal": 76,
+      "categoryScore": 125.9,
+      "categoryTrend": [8, 8, 8, 8],
+      "questionRanks": [
+        { "slug": "financial-insurance-best-general-3", "rank": 3, "score": 47.9, "mentionedAnswers": 15, "answers": 24 }
+      ],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    },
+    "보험다모아": {
+      "slug": "보험다모아",
+      "name": "보험다모아",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/%EB%B3%B4%ED%97%98%EB%8B%A4%EB%AA%A8%EC%95%84",
+      "categoryRank": 9,
+      "categoryTotal": 76,
+      "categoryScore": 93.3,
+      "categoryTrend": [9, 10, 9, 9],
+      "questionRanks": [],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    },
+    "신한라이프": {
+      "slug": "신한라이프",
+      "name": "신한라이프",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/%EC%8B%A0%ED%95%9C%EB%9D%BC%EC%9D%B4%ED%94%84",
+      "categoryRank": 10,
+      "categoryTotal": 76,
+      "categoryScore": 64.1,
+      "categoryTrend": [10, 9, 11, 10],
+      "questionRanks": [
+        { "slug": "financial-insurance-best-general-4", "rank": 3, "score": null, "mentionedAnswers": null, "answers": null }
+      ],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    },
+    "카카오페이손해보험": {
+      "slug": "카카오페이손해보험",
+      "name": "카카오페이손해보험",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%8E%98%EC%9D%B4%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98",
+      "categoryRank": 11,
+      "categoryTotal": 76,
+      "categoryScore": 61.4,
+      "categoryTrend": null,
+      "questionRanks": [
+        { "slug": "financial-insurance-best-general-5", "rank": 1, "score": null, "mentionedAnswers": null, "answers": null }
+      ],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    },
+    "db생명": {
+      "slug": "db생명",
+      "name": "DB생명",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/db%EC%83%9D%EB%AA%85",
+      "categoryRank": 12,
+      "categoryTotal": 76,
+      "categoryScore": 38.5,
+      "categoryTrend": null,
+      "questionRanks": [],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    },
+    "흥국화재": {
+      "slug": "흥국화재",
+      "name": "흥국화재",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/%ED%9D%A5%EA%B5%AD%ED%99%94%EC%9E%AC",
+      "categoryRank": null,
+      "categoryTotal": 76,
+      "categoryScore": null,
+      "categoryTrend": null,
+      "questionRanks": [
+        { "slug": "financial-insurance-best-general-3", "rank": 7, "score": 22.0, "mentionedAnswers": 9, "answers": 24 }
+      ],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    },
+    "한화손해보험": {
+      "slug": "한화손해보험",
+      "name": "한화손해보험",
+      "brandUrl": "https://www.genrank.com/ko-kr/e/%ED%95%9C%ED%99%94%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98",
+      "categoryRank": null,
+      "categoryTotal": 76,
+      "categoryScore": null,
+      "categoryTrend": null,
+      "questionRanks": [
+        { "slug": "financial-insurance-best-general-3", "rank": 8, "score": 21.4, "mentionedAnswers": 8, "answers": 24 }
+      ],
+      "modelRanksInFocus": null,
+      "citedSources": null,
+      "citedSourcesNote": null
+    }
+  },
+  "sourceUrls": {
+    "category": "https://www.genrank.com/ko-kr/c/services-financial-insurance",
+    "weekCategory": "https://www.genrank.com/ko-kr/w/2026-53/c/services-financial-insurance",
+    "methodology": "https://www.genrank.com/methodology",
+    "terms": "https://www.genrank.com/terms#data-license",
+    "contest": "https://www.genrank.com/ko-kr/contest",
+    "questionBase": "https://www.genrank.com/ko-kr/q/",
+    "brandBase": "https://www.genrank.com/ko-kr/e/"
+  }
+}

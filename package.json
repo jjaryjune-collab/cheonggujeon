@@ -1,0 +1,28 @@
+{
+  "name": "cheonggujeon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "청구전 — 병원 가기 전엔 예상 수령액, 청구한 뒤엔 실제 지급액을 대조하는 가상 샘플 보험금 검증 계산기",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/lib/insurance/engine.test.ts src/lib/insurance/parser.test.ts src/lib/genrank.test.ts src/lib/claims/paymentClaims.test.ts src/lib/claims/reconcile.test.ts src/lib/claims/profileCalc.test.ts",
+    "fetch:genrank": "node scripts/fetch-genrank.mjs",
+    "validate:snapshot": "node scripts/fetch-genrank.mjs --validate",
+    "check:secrets": "node scripts/check-secrets.mjs"
+  },
+  "dependencies": {
+    "next": "15.5.31",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "19.1.0",
+    "@types/react-dom": "19.1.0",
+    "tsx": "4.19.2",
+    "typescript": "5.7.2"
+  }
+}

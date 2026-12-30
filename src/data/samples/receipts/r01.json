@@ -1,0 +1,23 @@
+{
+  "sampleId": "R-01",
+  "isFictional": true,
+  "visitDate": "2026-12-20",
+  "visitType": "outpatient",
+  "disease": { "name": "급성 기관지염", "code": "J20.9", "note": "가상 상병" },
+  "policySampleId": "S-01",
+  "lines": [
+    { "id": "L1", "termId": "T1", "label": "진료비 본인부담(급여)", "amount": 17000 },
+    { "id": "L2", "termId": "T2", "label": "비급여(검사·처치)", "amount": 33000 },
+    { "id": "L3", "termId": "T3", "label": "처방조제", "amount": 8000 }
+  ],
+  "paidTotal": 58000,
+  "expectedResult": {
+    "lines": [
+      { "termId": "T1", "gross": 17000, "deduct": 3400, "expected": 13600 },
+      { "termId": "T2", "gross": 33000, "deduct": 9900, "expected": 23100 },
+      { "termId": "T3", "gross": 8000, "deduct": 1600, "expected": 6400 }
+    ],
+    "deductTotal": 14900,
+    "expectedTotal": 43100
+  }
+}

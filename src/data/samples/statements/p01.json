@@ -1,0 +1,12 @@
+{
+  "sampleId": "P-01",
+  "isFictional": true,
+  "policySampleId": "S-01",
+  "format": "sample-v1",
+  "rawText": "[가상 지급내역서·샘플]\n보험사: KB손보(가상)\n청구일: 2026-12-22\n지급일: 2026-12-24\n1. 질병통원(외래) 13,600원\n2. 질병통원(비급여) 23,100원\n지급 합계 36,700원",
+  "paidLines": [
+    { "termId": "T1", "label": "질병통원(외래)", "amount": 13600 },
+    { "termId": "T2", "label": "질병통원(비급여)", "amount": 23100 }
+  ],
+  "paidTotal": 36700
+}

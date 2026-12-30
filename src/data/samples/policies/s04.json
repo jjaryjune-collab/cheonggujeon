@@ -1,0 +1,85 @@
+{
+  "sampleId": "S-04",
+  "isFictional": true,
+  "anonymous": true,
+  "label": "익명 가상 샘플 증권",
+  "insurer": {
+    "brandName": "익명 샘플",
+    "displayName": "익명 가상 증권",
+    "genrankEntitySlug": ""
+  },
+  "productName": "가상 실손·정액 비교 샘플 S-04",
+  "policyNumber": "SAMPLE-0004",
+  "enrolledAt": "미기재",
+  "generation": "sample-v4",
+  "summary": "익명 외래 영수증(환자부담 230,220원)을 가상 실손 2개(급여·비급여)와 정액 1개 담보로 계산하는 비교 샘플입니다. 개인 식별 정보가 없는 100% 익명 가상 데이터입니다.",
+  "defaultDiseaseId": "anon-outpatient",
+  "receiptSampleId": "R-04",
+  "statementSampleId": "P-04",
+  "termsVerified": true,
+  "cumulativeLimit": {
+    "state": "none",
+    "medical": null,
+    "daily": null
+  },
+  "terms": [
+    {
+      "id": "T1",
+      "name": "실손(급여 본인부담)",
+      "shortName": "실손 급여",
+      "clause": "가상약관 제3조 1항",
+      "category": "covered_selfpay",
+      "lineKey": "selfPay",
+      "payoutType": "indemnity",
+      "perVisitLimit": 150000,
+      "annualLimit": 5000000,
+      "copayRate": 0.2,
+      "accepted": true,
+      "clauseText": "가상 실손형 담보. 외래 진료의 급여 본인부담금(진찰료·검사료·영상진단료·끝수처리)에서 20%를 공제한 금액을 지급한다. 1회 한도 150,000원, 연간 한도 5,000,000원."
+    },
+    {
+      "id": "T2",
+      "name": "실손(비급여)",
+      "shortName": "실손 비급여",
+      "clause": "가상약관 제3조 2항",
+      "category": "noncovered",
+      "lineKey": "nonCovered",
+      "payoutType": "indemnity",
+      "perVisitLimit": 50000,
+      "annualLimit": 2000000,
+      "copayRate": 0.3,
+      "accepted": true,
+      "clauseText": "가상 실손형 담보. 외래 진료의 비급여(CT진단료·선별급여)에서 30%를 공제한 금액을 지급한다. 1회 한도 50,000원, 연간 한도 2,000,000원."
+    },
+    {
+      "id": "T3",
+      "name": "정액(통원 1회당)",
+      "shortName": "정액 통원",
+      "clause": "가상약관 제5조",
+      "category": "fixed_visit",
+      "lineKey": "fixedVisit",
+      "payoutType": "fixed",
+      "fixedAmount": 30000,
+      "perVisitLimit": 30000,
+      "annualLimit": 600000,
+      "copayRate": 0,
+      "accepted": true,
+      "clauseText": "가상 정액형 담보. 외래(통원) 진료를 받은 경우 진료비와 관계없이 방문 1회당 30,000원을 정액으로 지급한다. 연간 한도 600,000원."
+    }
+  ],
+  "gaps": [
+    {
+      "name": "입원일당",
+      "note": "3일 입원 시 받을 금액이 0원으로 계산됩니다."
+    },
+    {
+      "name": "수술비",
+      "note": "수술 1회 기준 지급 담보가 없습니다."
+    }
+  ],
+  "usedThisYear": {
+    "T1": 388000,
+    "T2": 96400,
+    "T3": 90000
+  }
+}

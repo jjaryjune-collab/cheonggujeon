@@ -1,0 +1,13 @@
+{
+  "sampleId": "P-03",
+  "isFictional": true,
+  "policySampleId": "S-03",
+  "format": "sample-v1",
+  "rawText": "[가상 지급내역서·샘플]\n보험사: 삼성화재(가상)\n청구일: 2026-12-22\n지급일: 2026-12-24\n1. 질병통원(외래) 13,600원\n2. 질병통원(비급여) 24,750원\n3. 처방조제 7,200원\n지급 합계 45,550원",
+  "paidLines": [
+    { "termId": "T1", "label": "질병통원(외래)", "amount": 13600 },
+    { "termId": "T2", "label": "질병통원(비급여)", "amount": 24750 },
+    { "termId": "T3", "label": "처방조제", "amount": 7200 }
+  ],
+  "paidTotal": 45550
+}
