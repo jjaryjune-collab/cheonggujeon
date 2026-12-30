@@ -1,0 +1,62 @@
+name: refresh-genrank
+
+# GenRank.com 보험 카테고리 주간 스냅샷 갱신.
+# - 매주 월요일 06:00 KST = 일요일 21:00 UTC (cron 은 UTC 기준).
+# - GenRank 주간 측정일인 일요일(KST)을 피해 월요일에 실행한다. 스크립트도 KST 요일을 다시 확인한다.
+# - API 키는 GitHub Actions Secret `GENRANK_API_KEY` 에서만 읽는다. 저장소 파일에 키를 넣지 않는다.
+on:
+  schedule:
+    - cron: "0 21 * * 0" # Monday 06:00 Asia/Seoul (Sunday 21:00 UTC)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "요일 확인을 건너뛰고 수동 갱신 (일요일 KST 에는 쓰지 마세요)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-genrank
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Refresh GenRank snapshot
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.force }}" = "true" ]; then
+            node scripts/fetch-genrank.mjs --force
+          else
+            node scripts/fetch-genrank.mjs
+          fi
+
+      - name: Validate snapshot
+        run: node scripts/fetch-genrank.mjs --validate
+
+      - name: Commit snapshot if changed
+        run: |
+          if git diff --quiet -- src/data/genrank_snapshot.json src/data/genrank_archive; then
+            echo "변경 없음 — 커밋하지 않습니다."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/genrank_snapshot.json src/data/genrank_archive
+          git commit -m "chore(genrank): refresh weekly insurance snapshot"
+          git push
