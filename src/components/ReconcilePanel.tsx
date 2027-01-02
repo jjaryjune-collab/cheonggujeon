@@ -236,10 +236,17 @@ export default function ReconcilePanel({ policies, initialSampleId }: ReconcileP
               <span className="amountValue">{formatWon(Number(numbers.paidTotal) || 0)}</span>
             </div>
             <div className="amountItem">
-              <span className="amountLabel">차액</span>
-              <span className="amountValue">{formatSignedWon(Number(numbers.diff) || 0)}</span>
+              <span className="amountLabel">차액 (실지급 − 예상)</span>
+              <span
+                className={`amountValue ${Number(numbers.diff) < 0 ? "neg" : Number(numbers.diff) > 0 ? "pos" : ""}`}
+              >
+                {formatSignedWon(Number(numbers.diff) || 0)}
+              </span>
             </div>
           </div>
+          <p className="fine" style={{ marginTop: 6 }}>
+            차액 = 실지급 − 예상 · 덜 받은 금액은 −, 더 받은 금액은 +
+          </p>
 
           {numbers.referenceOnly ? (
             <p className="fine">참고용 숫자예요 — 아래 사유를 확인한 뒤 직접 판단해 주세요.</p>

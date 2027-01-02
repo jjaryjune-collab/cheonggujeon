@@ -35,6 +35,7 @@
 - 담보별 `예상 = min(금액 − 공제율, 1회/1일 한도, 연간 잔여 한도)`
 - 기본 샘플 S-01 · 급성 기관지염(17,000 / 33,000 / 8,000원) → **예상 43,100원** (공제 14,900원)
 - 지급내역서 샘플 P-01(36,700원)과 대조 → **차액 −6,400원, 처방조제 누락, 재청구 문구 생성**
+- **차액 부호 규칙: `차액 = 실지급 − 예상`** — 누락·과소 지급(실지급 < 예상)은 `−`(유니코드 마이너스, 예: `−6,400원`), 과다 지급(실지급 > 예상)은 `+`, 일치(실지급 = 예상)는 `0원`. 홈 예시(`engine.ts`)와 `/verify` 텍스트 대조(`claims/reconcile.ts`)가 같은 기준을 쓴다. 다만 재청구 문구의 금액처럼 **받을 돈 자체(양수)**를 뜻하는 표기는 부호 없이 양수 금액으로 둔다.
 
 모든 증권·약관·영수증·지급내역서는 가상 데이터입니다(`src/data/samples/`, `isFictional: true`, 증권번호 `SAMPLE-`).
 
@@ -50,7 +51,7 @@ npm run dev          # http://localhost:3000
 npm run build        # 프로덕션 빌드 (SSG/SSR)
 npm run start        # 빌드 결과 로컬 서버
 npm run typecheck    # tsc --noEmit
-npm test             # 계산 엔진·파서·GenRank 스냅샷·청구 병합/대조/프로필 엔진 단위 테스트 63건 (node:test + tsx)
+npm test             # 계산 엔진·파서·GenRank 스냅샷·청구 병합/대조/프로필 엔진 단위 테스트 64건 (node:test + tsx)
 npm run validate:snapshot   # GenRank 스냅샷 스키마 검증
 npm run check:secrets       # 키 형태·환경파일 노출 검사 (grk_ 키 · GENRANK_API_KEY · AIza 키 · .env)
 ```

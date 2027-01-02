@@ -5,7 +5,8 @@
  *  · 문자(SMS)·카카오톡 알림톡 복붙 → 브라우저 로컬 결정론 정규식 파서(parsePaidNotice) — AI 0회 · 서버 전송 0
  *  · 지급내역서 PDF/이미지 → 지급내역 판독 결과를 PaidNotice 로 변환해 같은 엔진에 투입
  *  · 매칭 키 = 보험사(정규명) + 사고/진료일(±3일) + 담보명/유형(classifyClaimCategory)
- *  · 상태 4종 = 정상 지급(일치) / 과소 지급 의심(차액 N원) / 누락 담보 의심(미지급 N건) / 확인 필요(사유)
+ *  · 상태 4종 = 정상 지급(일치) / 과소 지급 의심(차액 −N원) / 누락 담보 의심(미지급 N건) / 확인 필요(사유)
+ *  · 차액 부호 기준 = 실지급 − 예상 (덜 받았으면 −, 더 받았으면 +, 일치하면 0원)
  *  · 확인 필요 항목은 예상 합계에 절대 넣지 않고 미지급·과소 판정 근거로도 쓰지 않는다(오탐 차단).
  *  · PII 는 파싱 전에 마스킹(주민번호·전화·계좌·카드·성명) — 원문은 저장하지 않는다.
  */
@@ -1105,7 +1106,7 @@ const CGReconcile = (function () {
   function verdictLabel(verdict, numbers, reasonCode) {
     var n = numbers || {};
     if (verdict === "match") return "정상 지급(일치)";
-    if (verdict === "short_paid_suspect") return "과소 지급 의심(차액 " + num(Math.max(0, n.diff)).toLocaleString("ko-KR") + "원)";
+    if (verdict === "short_paid_suspect") return "과소 지급 의심(차액 " + signedWon(n.diff) + ")";
     if (verdict === "missing_coverage_suspect") return "누락 담보 의심(미지급 " + num(n.missingCount) + "건)";
     return "확인 필요" + (reasonText(reasonCode) ? " · " + reasonText(reasonCode) : "");
   }
@@ -1201,7 +1202,7 @@ const CGReconcile = (function () {
       verdict: "needs_check", reasonCode: "",
       numbers: {
         expectedTotal: expectedTotal, paidTotal: paidTotal == null ? 0 : paidTotal,
-        diff: expectedTotal - (paidTotal == null ? 0 : paidTotal),
+        diff: (paidTotal == null ? 0 : paidTotal) - expectedTotal,
         missingSum: 0, missingCount: 0, shortSum: 0,
         byCat: byCat, referenceOnly: false
       },
@@ -1362,6 +1363,12 @@ const CGReconcile = (function () {
   }
 
   function won(n) { return Math.round(Number(n) || 0).toLocaleString("ko-KR") + "원"; }
+  /** 차액 부호 표기 — 기준: 차액 = 실지급 − 예상. -6400 -> "−6,400원", 2000 -> "+2,000원", 0 -> "0원" */
+  function signedWon(n) {
+    var v = Math.round(Number(n) || 0);
+    if (!v) return "0원";
+    return (v > 0 ? "+" : "−") + Math.abs(v).toLocaleString("ko-KR") + "원";
+  }
   function sanitizeResultForSave(result, opts) {
     var o = opts || {};
     var r = result || {};
